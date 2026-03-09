@@ -1,0 +1,383 @@
+The Art of the Essay_ Intro, Conclusion & PEEL.html
+<!DOCTYPE html>
+<!-- saved from url=(0046)file:///C:/Users/HAIS/Desktop/esL10_unit2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Art of the Essay: Intro, Conclusion &amp; PEEL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./The Art of the Essay_ Intro, Conclusion &amp; PEEL_files/css2" rel="stylesheet">
+    <link rel="stylesheet" href="./The Art of the Essay_ Intro, Conclusion &amp; PEEL_files/all.min.css">
+    <style>
+/* 1. THE SETUP */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: #0f172a; /* Deep Navy */
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr;
+  min-height: 100vh;
+  place-items: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #f1f5f9;
+}
+
+.slide-container {
+  background-color: #ffffff; /* Ivory/White for readability */
+  color: #1e293b;
+  width: 1280px;
+  height: 720px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 60px;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Background Design - Subtle teal blobs */
+.slide-container::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, #2dd4bf22 0%, transparent 70%);
+  z-index: 0;
+}
+
+.slide-container::after {
+  content: '';
+  position: absolute;
+  bottom: -50px;
+  left: -50px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, #0ea5e922 0%, transparent 70%);
+  z-index: 0;
+}
+
+.slide-container > * { position: relative; z-index: 1; }
+
+/* 2. TYPOGRAPHY */
+h1, h2, h3 {
+  font-family: 'Outfit', sans-serif;
+  color: #0f172a;
+  margin: 0;
+}
+
+.slide-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  border-left: 8px solid #2dd4bf; /* Teal Accent */
+  padding-left: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+p, li, td, th {
+  font-size: 20px;
+  line-height: 1.5;
+  color: #334155;
+}
+
+.content-area {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+
+/* 3. LAYOUTS */
+.title-layout {
+  text-align: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.title-layout h1 { font-size: 72px; line-height: 1.1; margin-bottom: 20px; }
+.title-layout .subtitle { font-size: 28px; color: #64748b; font-weight: 400; }
+
+.section-title-layout {
+  text-align: center;
+  background-color: #0f172a;
+  color: #f1f5f9;
+  height: 100%;
+  margin: -60px;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.section-title-layout h2 { font-size: 80px; color: #2dd4bf; }
+.section-title-layout p { color: #94a3b8; font-size: 24px; }
+.section-title-layout hr { border: none; height: 4px; background: #2dd4bf; width: 100px; margin: 30px auto; }
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.image-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  height: 450px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+
+.tiled-content { display: flex; gap: 30px; }
+.tile {
+  background: #f8fafc;
+  padding: 30px;
+  border-radius: 16px;
+  border-bottom: 4px solid #2dd4bf;
+  flex: 1;
+}
+
+.tile i { font-size: 40px; color: #2dd4bf; margin-bottom: 20px; }
+.tile h3 { font-size: 24px; margin-bottom: 10px; }
+
+.bullet-list { list-style: none; }
+.bullet-list li { position: relative; padding-left: 45px; margin-bottom: 20px; }
+.bullet-list i { position: absolute; left: 0; top: 5px; color: #2dd4bf; font-size: 24px; }
+
+/* Example Box */
+.model-box {
+    background: #f1f5f9;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 10px solid #0ea5e9;
+    margin-top: 10px;
+}
+.model-text { font-style: italic; font-family: 'Georgia', serif; font-size: 19px; line-height: 1.6; }
+.label { font-weight: 700; color: #0ea5e9; text-transform: uppercase; font-size: 14px; margin-bottom: 5px; display: block; }
+
+/* Goals Box */
+.goal-box {
+    background: #eef2ff;
+    padding: 30px;
+    border-radius: 16px;
+    border: 2px dashed #6366f1;
+    margin-bottom: 20px;
+}
+
+/* Charts & Numbers */
+.highlight-numbers-layout { display: flex; align-items: center; gap: 80px; }
+.number { font-size: 180px; font-weight: 700; color: #2dd4bf; font-family: 'Outfit'; line-height: 1; }
+
+.table-layout table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.table-layout th { background: #f1f5f9; padding: 20px; text-align: left; font-weight: 700; }
+.table-layout td { padding: 20px; border-bottom: 1px solid #e2e8f0; }
+
+.qa-layout { text-align: center; }
+.qa-layout h2 { font-size: 64px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Title_Slide -->
+<div class="slide-container" id="slide1">
+    <div class="title-layout content-area">
+        <p class="subtitle">Cambridge Year 10 ESL</p>
+        <h1>Mastering the 5-Paragraph Essay</h1>
+        <p class="subtitle">Focus: Introduction, Conclusion &amp; The PEEL Strategy</p>
+    </div>
+</div>
+
+<!-- Slide 2: Learning Intentions & Success Criteria -->
+<div class="slide-container" id="slide2">
+    <h2 class="slide-title">Learning Intentions &amp; Success Criteria</h2>
+    <div class="content-area">
+        <div class="goal-box">
+            <h3 style="color: #6366f1; margin-bottom: 10px;"><i class="fa-solid fa-bullseye"></i> Learning Intention</h3>
+            <p style="font-size: 22px;">We are learning to structure a formal discursive essay by developing strong introductions, cohesive body paragraphs, and logical conclusions on the topic of technology.</p>
+        </div>
+        <div class="goal-box" style="background: #ecfdf5; border-color: #10b981;">
+            <h3 style="color: #059669; margin-bottom: 10px;"><i class="fa-solid fa-check-double"></i> Success Criteria</h3>
+            <ul class="bullet-list" style="font-size: 18px;">
+                <li><i class="fa-solid fa-check" style="color: #10b981;"></i> I can write an introduction with a hook and a clear thesis statement.</li>
+                <li><i class="fa-solid fa-check" style="color: #10b981;"></i> I can identify 3 main pillars (points) to support my argument.</li>
+                <li><i class="fa-solid fa-check" style="color: #10b981;"></i> I can apply the PEEL structure to ensure my body paragraphs are logical.</li>
+                <li><i class="fa-solid fa-check" style="color: #10b981;"></i> I can use transition words to link my ideas across the 5 paragraphs.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 3: Section_Title -->
+<div class="slide-container" id="slide3">
+    <div class="section-title-layout">
+        <hr>
+        <h2>The Roadmap for the Week</h2>
+        <p>Tuesday: Planning &amp; Structuring | Friday: Drafting &amp; Refining</p>
+    </div>
+</div>
+
+<!-- Slide 4: Model Intro -->
+<div class="slide-container" id="slide4">
+    <h2 class="slide-title">Model: The Introduction</h2>
+    <div class="content-area">
+        <div class="model-box">
+            <span class="label">Hook &amp; Context</span>
+            <p class="model-text">Did you know that the average teenager spends over seven hours a day looking at a screen? In the twenty-first century, digital devices have transformed how we communicate and learn.</p>
+            <span class="label">Thesis Statement</span>
+            <p class="model-text"><strong>This essay will argue that while technology offers educational benefits, it also presents risks to mental health and personal privacy.</strong></p>
+        </div>
+        <p style="font-size: 16px; margin-top: 15px; color: #64748b;"><i class="fa-solid fa-circle-info"></i> Notice how the thesis lists the 3 points we will see in the body.</p>
+    </div>
+</div>
+
+<!-- Slide 5: PEEL Review -->
+<div class="slide-container" id="slide5">
+    <h2 class="slide-title">Body Paragraph Review: PEEL</h2>
+    <div class="content-area">
+        <div class="bullet-list">
+            <ul>
+                <li><i class="fa-solid fa-1"></i> <strong>Point:</strong> Your main idea for this paragraph.</li>
+                <li><i class="fa-solid fa-2"></i> <strong>Evidence:</strong> A fact or example.</li>
+                <li><i class="fa-solid fa-3"></i> <strong>Explanation:</strong> Why does this evidence matter?</li>
+                <li><i class="fa-solid fa-4"></i> <strong>Link:</strong> Connect it back to your overall thesis.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 6: Model PEEL Paragraph -->
+<div class="slide-container" id="slide6">
+    <h2 class="slide-title">Model: PEEL Paragraph</h2>
+    <div class="content-area">
+        <div class="model-box" style="border-left-color: #2dd4bf;">
+            <p class="model-text">
+                <span style="color: #0f172a; font-weight: bold;">(P)</span> To begin with, social media can have a negative impact on the mental health of young people. 
+                <span style="color: #64748b;">(E)</span> For instance, studies show that frequent use of Instagram is linked to increased feelings of anxiety. 
+                <span style="color: #0ea5e9;">(E)</span> This is because users often compare their real lives to the "perfect" filtered images they see online, leading to lower self-esteem. 
+                <span style="color: #0f172a; font-weight: bold;">(L)</span> Consequently, it is clear that digital platforms can be psychologically damaging if not used carefully.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 7: Model Conclusion -->
+<div class="slide-container" id="slide7">
+    <h2 class="slide-title">Model: The Conclusion</h2>
+    <div class="content-area">
+        <div class="model-box" style="border-left-color: #f59e0b;">
+            <span class="label">Summary of Points</span>
+            <p class="model-text">In conclusion, technology is a double-edged sword. While it provides incredible access to information, we cannot ignore the issues regarding mental well-being and data security.</p>
+            <span class="label">Final Thought</span>
+            <p class="model-text">Ultimately, society must learn to balance innovation with caution to ensure that technology serves us, rather than controls us.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 8: Linking Words Table -->
+<div class="slide-container" id="slide8">
+    <h2 class="slide-title">Linking Words: The Glue</h2>
+    <div class="content-area">
+        <div class="table-layout">
+            <table>
+                <thead>
+                    <tr>
+                        <th>For the Body (PEEL)</th>
+                        <th>For Contrast</th>
+                        <th>For Conclusion</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Furthermore / Moreover</td>
+                        <td>On the other hand</td>
+                        <td>To conclude</td>
+                    </tr>
+                    <tr>
+                        <td>For instance / Specifically</td>
+                        <td>In contrast</td>
+                        <td>In summary</td>
+                    </tr>
+                    <tr>
+                        <td>Consequently / Therefore</td>
+                        <td>Nevertheless</td>
+                        <td>All things considered</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 9: Task Identification -->
+<div class="slide-container" id="slide9">
+    <div class="section-title-layout">
+        <hr>
+        <h2>Task: Identify Your 3 Pillars</h2>
+        <p>Use your 'Silent Debate' notes. What are your 3 points?</p>
+        <div style="display: flex; gap: 20px; justify-content: center; margin-top: 40px;">
+            <div style="background: #2dd4bf; color: #0f172a; padding: 20px; border-radius: 10px; width: 200px; text-align: center; font-weight: bold;">POINT 1</div>
+            <div style="background: #2dd4bf; color: #0f172a; padding: 20px; border-radius: 10px; width: 200px; text-align: center; font-weight: bold;">POINT 2</div>
+            <div style="background: #2dd4bf; color: #0f172a; padding: 20px; border-radius: 10px; width: 200px; text-align: center; font-weight: bold;">POINT 3</div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 10: Writing Goal -->
+<div class="slide-container" id="slide10">
+    <h2 class="slide-title">Your Writing Goal</h2>
+    <div class="content-area">
+        <div class="highlight-numbers-layout">
+            <div class="number">500</div>
+            <div>
+                <h3>Target Word Count</h3>
+                <p><strong>Intro:</strong> ~75 words</p>
+                <p><strong>3 Body Paragraphs:</strong> ~100 words each</p>
+                <p><strong>Conclusion:</strong> ~75 words</p>
+                <p style="margin-top: 20px; color: #64748b;">Quality over quantity! Make every word count.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 11: Production Task -->
+<div class="slide-container" id="slide11">
+    <h2 class="slide-title">Friday Goal: Draft &amp; Refine</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <p>By the end of this week, you should have:</p>
+                <ul class="bullet-list" style="margin-top: 20px;">
+                    <li><i class="fa-solid fa-check"></i> A hook and a thesis statement.</li>
+                    <li><i class="fa-solid fa-check"></i> Three PEEL paragraphs.</li>
+                    <li><i class="fa-solid fa-check"></i> A summary conclusion.</li>
+                </ul>
+            </div>
+            <div class="image-wrapper">
+                <img src="./The Art of the Essay_ Intro, Conclusion &amp; PEEL_files/3269089266874871697" alt="Students writing in class">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 12: Q&A -->
+<div class="slide-container" id="slide12">
+    <div class="qa-layout content-area">
+        <i class="fa-solid fa-circle-question" style="font-size: 80px; color: #2dd4bf; margin-bottom: 20px;"></i>
+        <h2>Ready for Friday?</h2>
+        <p>Homework: Draft your Intro and 3 Body Points for peer review.</p>
+        <div style="margin-top: 40px; font-weight: 700; color: #0f172a;">
+            Next Session: Focused Drafting &amp; Peer Feedback
+        </div>
+    </div>
+</div>
+
+
+</body></html>
